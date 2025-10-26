@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Curriculum — Mini Currículo</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>Portfólio</h1>
+      <p class="tagline">Estudante de Engenharia de Software</p>
+      <nav class="contact">
+        <a href="mailto:seuemail@exemplo.com">mcaroldonha898@gmail.com</a> · 
+        <a href="https://www.linkedin.com/in/seuperfil" target="_blank">www.linkedin.com/in/
+carol-donha-63a946233
+</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section class="about card">
+      <h2>Sobre</h2>
+      <p>Apresentação pessoal: Olá! <em> Meu nome é Maria Caroline Donha, sou estudante de Engenharia de Software e apaixonada por tecnologia.
+</p>Estou iniciando na área de desenvolvimento e busco oportunidades para aplicar meus conhecimentos em projetos reais, aprendendo e entregando resultados de qualidade.
+Tenho interesse em desenvolvimento web, automação de tarefas e criação de sistemas simples, usando HTML, CSS, JavaScript e Python.
+Sou dedicada, aprendo rápido e adoro transformar ideias em soluções práticas.
+</em>
+    </section>
+
+    <section class="skills card">
+      <h2>Habilidades</h2>
+      <ul>
+        <li>Linguagens: Python, JavaScript, HTML, CSS</li>
+        <li>Conceitos: Lógica de Programação, Estrutura de Dados, Algoritmos</li>
+        <li>Ferramentas: VS Code</li>
+        <li>Estudando atualmente: banco de dados MySQL</li>
+      </ul>
+    </section>
+
+    <section class="experience card">
+      <h2>Projetos / Experiência</h2>
+      <article>
+        <h3>Projeto simples de portfólio</h3>
+        <p>Criação de página pessoal com HTML e CSS.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Disponível para freelas, Workana • © <span id="ano"></span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
